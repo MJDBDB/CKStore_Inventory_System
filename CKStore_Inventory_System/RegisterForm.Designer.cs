@@ -32,16 +32,16 @@
             pictureBox1 = new PictureBox();
             label6 = new Label();
             label5 = new Label();
-            button2 = new Button();
-            button1 = new Button();
-            checkBox1 = new CheckBox();
+            register_signIn = new Button();
+            register_signup_btn = new Button();
+            register_showPass = new CheckBox();
             register_password = new TextBox();
             label4 = new Label();
             register_username = new TextBox();
             label2 = new Label();
             close = new Label();
             label1 = new Label();
-            register_confirmPassword = new TextBox();
+            register_cPassword = new TextBox();
             label7 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -53,7 +53,7 @@
             panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(label6);
             panel1.Controls.Add(label5);
-            panel1.Controls.Add(button2);
+            panel1.Controls.Add(register_signIn);
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
@@ -91,42 +91,44 @@
             label5.TabIndex = 10;
             label5.Text = "Already have an Account?";
             // 
-            // button2
+            // register_signIn
             // 
-            button2.BackColor = Color.FromArgb(128, 128, 255);
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.ForeColor = SystemColors.ControlLightLight;
-            button2.Location = new Point(12, 394);
-            button2.Name = "button2";
-            button2.Size = new Size(304, 35);
-            button2.TabIndex = 10;
-            button2.Text = "SIGN IN";
-            button2.UseVisualStyleBackColor = false;
+            register_signIn.BackColor = Color.FromArgb(128, 128, 255);
+            register_signIn.FlatStyle = FlatStyle.Flat;
+            register_signIn.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            register_signIn.ForeColor = SystemColors.ControlLightLight;
+            register_signIn.Location = new Point(12, 394);
+            register_signIn.Name = "register_signIn";
+            register_signIn.Size = new Size(304, 35);
+            register_signIn.TabIndex = 10;
+            register_signIn.Text = "SIGN IN";
+            register_signIn.UseVisualStyleBackColor = false;
+            register_signIn.Click += register_signIn_Click;
             // 
-            // button1
+            // register_signup_btn
             // 
-            button1.BackColor = Color.FromArgb(128, 128, 255);
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.ForeColor = SystemColors.ControlLightLight;
-            button1.Location = new Point(350, 364);
-            button1.Name = "button1";
-            button1.Size = new Size(118, 35);
-            button1.TabIndex = 18;
-            button1.Text = "SIGN UP";
-            button1.UseVisualStyleBackColor = false;
+            register_signup_btn.BackColor = Color.FromArgb(128, 128, 255);
+            register_signup_btn.FlatStyle = FlatStyle.Flat;
+            register_signup_btn.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            register_signup_btn.ForeColor = SystemColors.ControlLightLight;
+            register_signup_btn.Location = new Point(350, 364);
+            register_signup_btn.Name = "register_signup_btn";
+            register_signup_btn.Size = new Size(118, 35);
+            register_signup_btn.TabIndex = 18;
+            register_signup_btn.Text = "SIGN UP";
+            register_signup_btn.UseVisualStyleBackColor = false;
+            register_signup_btn.Click += register_signup_btn_Click;
             // 
-            // checkBox1
+            // register_showPass
             // 
-            checkBox1.AutoSize = true;
-            checkBox1.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            checkBox1.Location = new Point(350, 316);
-            checkBox1.Name = "checkBox1";
-            checkBox1.Size = new Size(143, 21);
-            checkBox1.TabIndex = 17;
-            checkBox1.Text = "Show Password";
-            checkBox1.UseVisualStyleBackColor = true;
+            register_showPass.AutoSize = true;
+            register_showPass.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            register_showPass.Location = new Point(350, 316);
+            register_showPass.Name = "register_showPass";
+            register_showPass.Size = new Size(143, 21);
+            register_showPass.TabIndex = 17;
+            register_showPass.Text = "Show Password";
+            register_showPass.UseVisualStyleBackColor = true;
             // 
             // register_password
             // 
@@ -173,6 +175,7 @@
             close.Size = new Size(18, 18);
             close.TabIndex = 12;
             close.Text = "X";
+            close.Click += close_Click;
             // 
             // label1
             // 
@@ -184,13 +187,13 @@
             label1.TabIndex = 11;
             label1.Text = "REGISTER";
             // 
-            // register_confirmPassword
+            // register_cPassword
             // 
-            register_confirmPassword.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            register_confirmPassword.Location = new Point(350, 284);
-            register_confirmPassword.Name = "register_confirmPassword";
-            register_confirmPassword.Size = new Size(297, 26);
-            register_confirmPassword.TabIndex = 20;
+            register_cPassword.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            register_cPassword.Location = new Point(350, 284);
+            register_cPassword.Name = "register_cPassword";
+            register_cPassword.Size = new Size(297, 26);
+            register_cPassword.TabIndex = 20;
             // 
             // label7
             // 
@@ -207,11 +210,11 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(685, 454);
-            Controls.Add(register_confirmPassword);
+            Controls.Add(register_cPassword);
             Controls.Add(label7);
             Controls.Add(panel1);
-            Controls.Add(button1);
-            Controls.Add(checkBox1);
+            Controls.Add(register_signup_btn);
+            Controls.Add(register_showPass);
             Controls.Add(register_password);
             Controls.Add(label4);
             Controls.Add(register_username);
@@ -220,6 +223,7 @@
             Controls.Add(label1);
             FormBorderStyle = FormBorderStyle.None;
             Name = "RegisterForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "RegisterForm";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
@@ -234,16 +238,16 @@
         private PictureBox pictureBox1;
         private Label label6;
         private Label label5;
-        private Button button2;
-        private Button button1;
-        private CheckBox checkBox1;
+        private Button register_signIn;
+        private Button register_signup_btn;
+        private CheckBox register_showPass;
         private TextBox register_password;
         private Label label4;
         private TextBox register_username;
         private Label label2;
         private Label close;
         private Label label1;
-        private TextBox register_confirmPassword;
+        private TextBox register_cPassword;
         private Label label7;
     }
 }

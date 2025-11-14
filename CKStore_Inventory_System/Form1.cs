@@ -6,5 +6,19 @@ namespace CKStore_Inventory_System
         {
             InitializeComponent();
         }
+        // Closes the Login Form
+        private void close_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        // Switches to Register Form
+        private void login_register_Click(object sender, EventArgs e)
+        {
+            RegisterForm regForm = new RegisterForm();
+            regForm.Show();
+
+            this.Hide();
+        }
     }
 }

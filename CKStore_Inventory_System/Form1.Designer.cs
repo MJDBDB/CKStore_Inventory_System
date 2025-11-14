@@ -39,7 +39,7 @@
             login_username = new TextBox();
             login_password = new TextBox();
             label4 = new Label();
-            login_showPassword = new CheckBox();
+            login_showPass = new CheckBox();
             login_btn = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -101,6 +101,7 @@
             login_register.TabIndex = 10;
             login_register.Text = "REGISTER";
             login_register.UseVisualStyleBackColor = false;
+            login_register.Click += login_register_Click;
             // 
             // label1
             // 
@@ -121,6 +122,7 @@
             close.Size = new Size(18, 18);
             close.TabIndex = 3;
             close.Text = "X";
+            close.Click += close_Click;
             // 
             // label2
             // 
@@ -159,16 +161,16 @@
             label4.TabIndex = 6;
             label4.Text = "Password:";
             // 
-            // login_showPassword
+            // login_showPass
             // 
-            login_showPassword.AutoSize = true;
-            login_showPassword.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            login_showPassword.Location = new Point(352, 256);
-            login_showPassword.Name = "login_showPassword";
-            login_showPassword.Size = new Size(143, 21);
-            login_showPassword.TabIndex = 8;
-            login_showPassword.Text = "Show Password";
-            login_showPassword.UseVisualStyleBackColor = true;
+            login_showPass.AutoSize = true;
+            login_showPass.Font = new Font("Arial Rounded MT Bold", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            login_showPass.Location = new Point(352, 256);
+            login_showPass.Name = "login_showPass";
+            login_showPass.Size = new Size(143, 21);
+            login_showPass.TabIndex = 8;
+            login_showPass.Text = "Show Password";
+            login_showPass.UseVisualStyleBackColor = true;
             // 
             // login_btn
             // 
@@ -190,7 +192,7 @@
             BackColor = Color.White;
             ClientSize = new Size(685, 454);
             Controls.Add(login_btn);
-            Controls.Add(login_showPassword);
+            Controls.Add(login_showPass);
             Controls.Add(login_password);
             Controls.Add(label4);
             Controls.Add(login_username);
@@ -218,7 +220,7 @@
         private TextBox login_username;
         private TextBox login_password;
         private Label label4;
-        private CheckBox login_showPassword;
+        private CheckBox login_showPass;
         private Button login_btn;
         private Label label6;
         private Label label5;
